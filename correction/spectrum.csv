@@ -1,0 +1,151 @@
+data,model,PC,published_fraction_approx,variance_fraction_approx
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",1,0.05889,0.068818
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",2,0.056723,0.063848
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",3,0.055579,0.061299
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",4,0.054904,0.059818
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",5,0.054468,0.058872
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",6,0.052717,0.055149
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",7,0.052191,0.054054
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",8,0.051024,0.051663
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",9,0.050376,0.050359
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",10,0.049846,0.049306
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",11,0.049493,0.04861
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",12,0.048805,0.047268
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",13,0.048234,0.046168
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",14,0.047772,0.045286
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",15,0.04726,0.044322
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",16,0.045733,0.041503
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",17,0.04476,0.039757
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",18,0.043946,0.038324
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",19,0.043737,0.03796
+Pijuan-Sala et al.,"LDVAE, normal, batch norm",20,0.043539,0.037617
+Cao et al.,"LDVAE, normal, batch norm",1,0.148471,0.209977
+Cao et al.,"LDVAE, normal, batch norm",2,0.125001,0.148838
+Cao et al.,"LDVAE, normal, batch norm",3,0.11475,0.125429
+Cao et al.,"LDVAE, normal, batch norm",4,0.101355,0.097854
+Cao et al.,"LDVAE, normal, batch norm",5,0.095004,0.085975
+Cao et al.,"LDVAE, normal, batch norm",6,0.094019,0.084201
+Cao et al.,"LDVAE, normal, batch norm",7,0.090753,0.078454
+Cao et al.,"LDVAE, normal, batch norm",8,0.081169,0.062758
+Cao et al.,"LDVAE, normal, batch norm",9,0.076955,0.056411
+Cao et al.,"LDVAE, normal, batch norm",10,0.072524,0.050102
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",1,0.078104,0.11025
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",2,0.073503,0.097644
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",3,0.066323,0.079497
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",4,0.062367,0.070297
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",5,0.060998,0.067245
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",6,0.05843,0.061702
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",7,0.05687,0.058452
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",8,0.055898,0.05647
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",9,0.0537,0.052117
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",10,0.05172,0.048344
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",11,0.048693,0.042852
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",12,0.048201,0.04199
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",13,0.047669,0.041067
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",14,0.044895,0.036427
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",15,0.042879,0.033229
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",16,0.041625,0.031314
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",17,0.040309,0.029365
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",18,0.036128,0.02359
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",19,0.031687,0.018147
+Pijuan-Sala et al.,"LDVAE, logistic normal, batch norm",20,0.0,0.0
+Cao et al.,"LDVAE, logistic normal, batch norm",1,0.149332,0.1937
+Cao et al.,"LDVAE, logistic normal, batch norm",2,0.138287,0.166107
+Cao et al.,"LDVAE, logistic normal, batch norm",3,0.125907,0.137697
+Cao et al.,"LDVAE, logistic normal, batch norm",4,0.109964,0.105032
+Cao et al.,"LDVAE, logistic normal, batch norm",5,0.106381,0.0983
+Cao et al.,"LDVAE, logistic normal, batch norm",6,0.102645,0.091517
+Cao et al.,"LDVAE, logistic normal, batch norm",7,0.093327,0.075655
+Cao et al.,"LDVAE, logistic normal, batch norm",8,0.090973,0.071886
+Cao et al.,"LDVAE, logistic normal, batch norm",9,0.083184,0.060105
+Cao et al.,"LDVAE, logistic normal, batch norm",10,0.0,0.0
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",1,0.071988,0.099179
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",2,0.059627,0.068044
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",3,0.056877,0.061913
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",4,0.055515,0.058981
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",5,0.054841,0.057558
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",6,0.05442,0.056679
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",7,0.052344,0.052437
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",8,0.051987,0.051725
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",9,0.051274,0.050315
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",10,0.050585,0.048971
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",11,0.050178,0.048186
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",12,0.049698,0.047268
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",13,0.049411,0.046726
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",14,0.048187,0.044439
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",15,0.047619,0.043397
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",16,0.047148,0.042543
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",17,0.046743,0.041815
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",18,0.045911,0.040339
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",19,0.043867,0.036829
+Pijuan-Sala et al.,"LDVAE, normal, no batch norm",20,0.011779,0.002655
+Cao et al.,"LDVAE, normal, no batch norm",1,0.149814,0.207121
+Cao et al.,"LDVAE, normal, no batch norm",2,0.137301,0.173966
+Cao et al.,"LDVAE, normal, no batch norm",3,0.119663,0.132141
+Cao et al.,"LDVAE, normal, no batch norm",4,0.108368,0.108372
+Cao et al.,"LDVAE, normal, no batch norm",5,0.101367,0.094822
+Cao et al.,"LDVAE, normal, no batch norm",6,0.090324,0.075287
+Cao et al.,"LDVAE, normal, no batch norm",7,0.087028,0.069894
+Cao et al.,"LDVAE, normal, no batch norm",8,0.082072,0.062159
+Cao et al.,"LDVAE, normal, no batch norm",9,0.078846,0.05737
+Cao et al.,"LDVAE, normal, no batch norm",10,0.045218,0.018868
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",1,0.080879,0.118201
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",2,0.06901,0.086056
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",3,0.067714,0.082853
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",4,0.061082,0.067419
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",5,0.059118,0.063153
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",6,0.057844,0.06046
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",7,0.057562,0.059872
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",8,0.054787,0.054238
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",9,0.053542,0.051802
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",10,0.053129,0.051006
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",11,0.051254,0.047469
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",12,0.050124,0.045398
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",13,0.049305,0.043927
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",14,0.045928,0.038117
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",15,0.042641,0.032855
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",16,0.041449,0.031044
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",17,0.037298,0.025137
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",18,0.034545,0.021563
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",19,0.032791,0.019429
+Pijuan-Sala et al.,"LDVAE, logistic normal, no batch norm",20,0.0,0.0
+Cao et al.,"LDVAE, logistic normal, no batch norm",1,0.141258,0.175755
+Cao et al.,"LDVAE, logistic normal, no batch norm",2,0.129252,0.14715
+Cao et al.,"LDVAE, logistic normal, no batch norm",3,0.116419,0.119381
+Cao et al.,"LDVAE, logistic normal, no batch norm",4,0.112987,0.112445
+Cao et al.,"LDVAE, logistic normal, no batch norm",5,0.109642,0.105886
+Cao et al.,"LDVAE, logistic normal, no batch norm",6,0.107952,0.102647
+Cao et al.,"LDVAE, logistic normal, no batch norm",7,0.103437,0.09424
+Cao et al.,"LDVAE, logistic normal, no batch norm",8,0.09813,0.084817
+Cao et al.,"LDVAE, logistic normal, no batch norm",9,0.080922,0.057679
+Cao et al.,"LDVAE, logistic normal, no batch norm",10,0.0,0.0
+Pijuan-Sala et al.,VAE,1,0.080044,0.119261
+Pijuan-Sala et al.,VAE,2,0.070186,0.091693
+Pijuan-Sala et al.,VAE,3,0.067782,0.085519
+Pijuan-Sala et al.,VAE,4,0.061865,0.07124
+Pijuan-Sala et al.,VAE,5,0.059067,0.064942
+Pijuan-Sala et al.,VAE,6,0.057221,0.060946
+Pijuan-Sala et al.,VAE,7,0.055977,0.058326
+Pijuan-Sala et al.,VAE,8,0.054058,0.054395
+Pijuan-Sala et al.,VAE,9,0.052587,0.051474
+Pijuan-Sala et al.,VAE,10,0.050553,0.047569
+Pijuan-Sala et al.,VAE,11,0.049319,0.045275
+Pijuan-Sala et al.,VAE,12,0.048508,0.0438
+Pijuan-Sala et al.,VAE,13,0.047316,0.041673
+Pijuan-Sala et al.,VAE,14,0.043248,0.034814
+Pijuan-Sala et al.,VAE,15,0.039291,0.028736
+Pijuan-Sala et al.,VAE,16,0.038253,0.027238
+Pijuan-Sala et al.,VAE,17,0.034814,0.02256
+Pijuan-Sala et al.,VAE,18,0.033083,0.020373
+Pijuan-Sala et al.,VAE,19,0.030141,0.01691
+Pijuan-Sala et al.,VAE,20,0.026686,0.013256
+Cao et al.,VAE,1,0.133934,0.174211
+Cao et al.,VAE,2,0.124449,0.150411
+Cao et al.,VAE,3,0.107266,0.111743
+Cao et al.,VAE,4,0.103632,0.104299
+Cao et al.,VAE,5,0.0988,0.0948
+Cao et al.,VAE,6,0.095145,0.087915
+Cao et al.,VAE,7,0.090096,0.078832
+Cao et al.,VAE,8,0.088498,0.07606
+Cao et al.,VAE,9,0.082518,0.06613
+Cao et al.,VAE,10,0.075663,0.055598
